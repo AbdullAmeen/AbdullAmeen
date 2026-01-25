@@ -44,9 +44,9 @@
   </tr>
 
   <tr>
-    <td>🌐 <b>Portfolio Website</b></td>
-    <td>My personal portfolio site</td>
-    <td>https://abdulla-ameen.vercel.app</td>
+    <td>🛒 <a href="https://abdulla-ameen.vercel.app/"><b>Personal Website</b></a></td>
+    <td>personal portfolio site showcasing skill,educations etc</td>
+    <td>✅ Completed</td>
   </tr>
 </table>
 
