@@ -45,8 +45,8 @@
 
   <tr>
     <td>🌐 <b>Portfolio Website</b></td>
-    <td>My personal portfolio site — launching soon!</td>
-    <td>🚧 Coming Soon</td>
+    <td>My personal portfolio site</td>
+    <td>https://abdulla-ameen.vercel.app</td>
   </tr>
 </table>
 
