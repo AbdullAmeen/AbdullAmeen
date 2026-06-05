@@ -26,24 +26,6 @@
   </tr>
 
   <tr>
-    <td>📺 <a href="https://github.com/AbdullAmeen/Youtube_clown"><b>Youtube_clown</b></a></td>
-    <td>A playful, YouTube-inspired video platform made completely from scratch.</td>
-    <td>✅ Completed</td>
-  </tr>
-
-  <tr>
-    <td>🎬 <a href="https://github.com/AbdullAmeen/Netflix-clown"><b>Netflix-clown</b></a></td>
-    <td>A sleek Netflix-like streaming UI built for fun and learning.</td>
-    <td>✅ Completed</td>
-  </tr>
-
-  <tr>
-    <td>🛒 <a href="https://github.com/AbdullAmeen/Amazon_clown"><b>Amazon_clown</b></a></td>
-    <td>A mini Amazon clone — browse, shop, and explore e-commerce design ideas.</td>
-    <td>✅ Completed</td>
-  </tr>
-
-  <tr>
     <td>🛒 <a href="https://abdulla-ameen.vercel.app/"><b>Personal Website</b></a></td>
     <td>personal portfolio site showcasing skill,educations etc</td>
     <td>✅ Completed</td>
