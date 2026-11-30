@@ -11,7 +11,7 @@
 <h1 align="center">Hi, I'm Abdulla Ameen 👋</h1>
 
 <p align="center">
-  Full-Stack Developer | Web Designer | Creative Problem Solver
+  Front-end Developer | Web Designer | Creative Problem Solver
 </p>
 
 <p align="center">
