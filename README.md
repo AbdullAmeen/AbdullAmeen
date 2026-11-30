@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=blur&height=220&color=gradient&text=Abdulla%20Ameen&section=header&textBg=false&fontColor=f9f5ff&fontAlign=50&fontSize=60&animation=fadeIn" alt="Abdulla Ameen Header"/>
+  <img src="https://capsule-render.vercel.app/api?type=blur&height=220&color=gradient&text=Abdulla%20Ameen&section=header&textBg=false&fontColor=f9f5ff&fontAlign=50&fontSize=60&animation=fadeIn" alt="Abdulla Ameen header" />
 </p>
 
 <p align="center">
@@ -39,6 +39,22 @@ My portfolio showcases my skills, experience, education, and selected projects.
 
 ---
 
+## 🍽️ Kerala Restaurant Website
+
+A restaurant website created to showcase Kerala cuisine, menu offerings, and restaurant details through a modern and responsive interface.
+
+🔗 **Live Website:** [keralarestaurant.vercel.app](https://keralarestaurant.vercel.app/)
+
+### Key Features
+
+- Modern and appetizing restaurant design
+- Responsive layout for all devices
+- Menu and restaurant information
+- Clear navigation and presentation
+- Optimized for accessibility and usability
+
+---
+
 ## 🛍️ E-Commerce Website
 
 A modern e-commerce platform designed to provide users with a smooth and convenient online shopping experience.
@@ -70,8 +86,10 @@ A modern e-commerce platform designed to provide users with a smooth and conveni
 
 | Project | Description | Status |
 |:--|:--|:--|
+| 🍽️ **[Kerala Restaurant](https://keralarestaurant.vercel.app/)** | A restaurant website showcasing Kerala cuisine and dining experiences. | ✅ Completed |
 | 🛒 **[E-Commerce Website](https://vanilla-ecommerce-eight.vercel.app/)** | A complete online shopping interface for browsing products and managing purchases. | ✅ Completed |
 | 🌐 **[Personal Portfolio](https://abdulla-ameen.vercel.app/)** | A portfolio presenting my projects, skills, education, and personal background. | ✅ Completed |
+
 ---
 
 ## 🧰 Technologies
