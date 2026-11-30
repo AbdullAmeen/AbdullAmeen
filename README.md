@@ -70,8 +70,8 @@ A modern e-commerce platform designed to provide users with a smooth and conveni
 
 | Project | Description | Status |
 |:--|:--|:--|
-| 🛒 **E-Commerce Website** | A complete online shopping interface for browsing products and managing purchases. |  |
-| 🌐 **Personal Portfolio** | A portfolio presenting my projects, skills, education, and personal background. | ✅ Completed |
+| 🛒 **[E-Commerce Website](https://vanilla-ecommerce-eight.vercel.app/)** | A complete online shopping interface for browsing products and managing purchases. | ✅ Completed |
+| 🌐 **[Personal Portfolio](https://abdulla-ameen.vercel.app/)** | A portfolio presenting my projects, skills, education, and personal background. | ✅ Completed |
 ---
 
 ## 🧰 Technologies
